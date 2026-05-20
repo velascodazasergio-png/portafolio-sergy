@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sergio Velasco — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Shippori+Mincho:wght@400;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+  <canvas id="bg-canvas"></canvas>
+  <div class="vignette"></div>
+  <div class="petals-container" id="petals"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-jp">桜</span>
+      <span class="logo-text">S<span class="logo-dot">.</span>Velasco</span>
+    </div>
+    <div class="nav-links">
+      <a href="#sobre-mi"><span class="nav-jp">私</span> Sobre mí</a>
+      <a href="#habilidades"><span class="nav-jp">技</span> Skills</a>
+      <a href="#tecnologias"><span class="nav-jp">言</span> Stack</a>
+      <a href="#proyectos"><span class="nav-jp">作</span> Proyectos</a>
+      <a href="#contacto"><span class="nav-jp">連</span> Contacto</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <div class="hero-left">
+      <div class="tree-wrap">
+        <img src="arbol.gif" alt="sakura" class="tree-gif"/>
+      </div>
+      <div class="photo-block">
+        <canvas id="photo-aura-canvas"></canvas>
+        <div class="cloud-top"></div>
+        <div class="cloud-mid"></div>
+        <img src="sergio.png" alt="Sergio Velasco" class="photo-img"/>
+        <div class="cloud-bottom"></div>
+        <div class="cloud-floor"></div>
+      </div>
+    </div>
+
+    <div class="hero-center">
+      <div class="hero-kamon"><span>✦</span><span class="jp-subtitle">フロントエンド開発者</span><span>✦</span></div>
+      <h1 class="hero-name">
+        <span class="name-sergio">Sergio</span>
+        <span class="name-velasco">Velasco Daza</span>
+        <span class="name-jp">ヴェラスコ</span>
+      </h1>
+      <div class="hero-divider"><span class="div-line"></span><span class="div-icon">⊹</span><span class="div-line"></span></div>
+      <p class="hero-desc">Creo interfaces inmersivas donde el código se convierte en arte digital. Especialista en experiencias web oscuras, animaciones 3D y UI que trascienden lo ordinario.</p>
+      <div class="hero-btns">
+        <a href="#proyectos" class="btn-main"><span class="btn-jp">見る</span><span>Ver proyectos</span></a>
+        <a href="#contacto" class="btn-ghost">連絡する · Contacto</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="aura-scene">
+        <canvas id="aura-canvas"></canvas>
+        <div class="pokemon-wrap">
+          <img src="pokemon.gif" alt="pokemon" class="pokemon-gif"/>
+          <div class="pokemon-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scroll-hint"><div class="scroll-kanji">下</div><div class="scroll-line"></div></div>
+
+  <!-- SOBRE MÍ -->
+  <section class="section-full reveal-section" id="sobre-mi">
+    <div class="section-inner">
+      <div class="section-badge">私について</div>
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="section-divider"><span class="div-line"></span><span class="div-icon">⊹</span><span class="div-line"></span></div>
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <p class="sobre-desc">
+            Desarrollador creativo con enfoque en la <em class="highlight">innovación digital</em>, especializado en diseño gráfico, modelado 3D y desarrollo web. Me apasiona transformar ideas en experiencias visuales y funcionales, combinando estética, tecnología y creatividad.
+          </p>
+          <div class="sobre-tags">
+            <span class="tag">🎨 Diseño Gráfico</span>
+            <span class="tag">🧊 Modelado 3D</span>
+            <span class="tag">💻 Desarrollo Web</span>
+            <span class="tag">✨ UI / UX</span>
+          </div>
+        </div>
+        <div class="sobre-deco">
+          <div class="deco-ring deco-ring--1"></div>
+          <div class="deco-ring deco-ring--2"></div>
+          <div class="deco-ring deco-ring--3"></div>
+          <div class="deco-center">
+            <span class="deco-kanji">創</span>
+            <span class="deco-sub">Creación</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section class="section-full reveal-section" id="habilidades">
+    <div class="section-inner">
+      <div class="section-badge">技術</div>
+      <h2 class="section-title">Habilidades</h2>
+      <div class="section-divider"><span class="div-line"></span><span class="div-icon">⊹</span><span class="div-line"></span></div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon-wrap"><span class="skill-icon">🎨</span></div>
+          <h3 class="skill-name">Diseño Gráfico</h3>
+          <p class="skill-desc">Branding, composición visual y edición con ojo estético y precisión creativa.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct:88%"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-wrap"><span class="skill-icon">🧊</span></div>
+          <h3 class="skill-name">Modelado 3D</h3>
+          <p class="skill-desc">Modelado y renderizado para visualizaciones y proyectos digitales impactantes.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct:80%"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-wrap"><span class="skill-icon">💻</span></div>
+          <h3 class="skill-name">Desarrollo Web</h3>
+          <p class="skill-desc">HTML, CSS y bases sólidas de frontend para construir experiencias modernas.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct:85%"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-wrap"><span class="skill-icon">🖼️</span></div>
+          <h3 class="skill-name">UI Design</h3>
+          <p class="skill-desc">Creación de interfaces atractivas, intuitivas y con identidad visual única.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct:90%"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-wrap"><span class="skill-icon">💡</span></div>
+          <h3 class="skill-name">Innovación</h3>
+          <p class="skill-desc">Pensamiento creativo, resolución de problemas y adaptabilidad a nuevas tecnologías.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct:92%"></div></div>
+          <span class="skill-pct">92%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon-wrap"><span class="skill-icon">📱</span></div>
+          <h3 class="skill-name">Contenido Visual</h3>
+          <p class="skill-desc">Diseño de contenido para redes y proyectos digitales colaborativos.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct:87%"></div></div>
+          <span class="skill-pct">87%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LENGUAJES Y TECNOLOGÍAS -->
+  <section class="section-full reveal-section" id="tecnologias">
+    <div class="section-inner">
+      <div class="section-badge">言語と技術</div>
+      <h2 class="section-title">Lenguajes y Tecnologías</h2>
+      <div class="section-divider"><span class="div-line"></span><span class="div-icon">⊹</span><span class="div-line"></span></div>
+      <p class="tech-intro">El stack con el que doy vida a interfaces y experiencias digitales. Pasa el cursor sobre cada esfera para sentir su aura.</p>
+      <div class="tech-filters" id="techFilters" role="group" aria-label="Filtrar tecnologías por categoría">
+        <button class="tech-filter is-active" data-filter="all" aria-pressed="true">Todo</button>
+        <button class="tech-filter" data-filter="lang" aria-pressed="false">Lenguajes</button>
+        <button class="tech-filter" data-filter="framework" aria-pressed="false">Frameworks</button>
+        <button class="tech-filter" data-filter="tool" aria-pressed="false">Herramientas</button>
+      </div>
+      <div class="tech-cloud" id="techCloud" aria-label="Constelación de tecnologías"></div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section-full reveal-section" id="proyectos">
+    <div class="section-inner">
+      <div class="section-badge">作品</div>
+      <h2 class="section-title">Proyectos</h2>
+      <div class="section-divider"><span class="div-line"></span><span class="div-icon">⊹</span><span class="div-line"></span></div>
+      <div class="projects-grid">
+        <a href="https://github.com/velascodazasergio-png/music-stream-app" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-tag">HTML · CSS</div>
+          <h3 class="project-name">Music-stream</h3>
+          <p class="project-desc">Sitios web estáticos con estructura semántica limpia y estilos cuidados al detalle visual.</p>
+          <div class="project-footer">
+            <span class="project-tech">HTML</span>
+            <span class="project-tech">CSS</span>
+            <span class="project-link-arrow">↗</span>
+          </div>
+        </a>
+        <a href="https://campus.example.com" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-tag">Académico</div>
+          <h3 class="project-name">Proyectos Campus Virtual</h3>
+          <p class="project-desc">Proyectos académicos e interactivos desarrollados en plataformas virtuales de aprendizaje.</p>
+          <div class="project-footer">
+            <span class="project-tech">E-learning</span>
+            <span class="project-tech">UI</span>
+            <span class="project-link-arrow">↗</span>
+          </div>
+        </a>
+        <a href="https://github.com/velascodazasergio-png/Proyecto_JavaScript_velascosergy" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-tag">Plataforma</div>
+          <h3 class="project-name">Campusbuild</h3>
+          <p class="project-desc">Diseño de plataformas tipo empresarial con foco en accesibilidad, flujo de usuario y arquitectura de información.</p>
+          <div class="project-footer">
+            <span class="project-tech">Javascript</span>
+            <span class="project-tech">html y css</span>
+            <span class="project-link-arrow">↗</span>
+          </div>
+        </a>
+        <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-tag">UI · Interfaces</div>
+          <h3 class="project-name">Interfaces Visuales</h3>
+          <p class="project-desc">Implementación de interfaces modernas con animaciones, paletas oscuras y microinteracciones que elevan la UX.</p>
+          <div class="project-footer">
+            <span class="project-tech">CSS</span>
+            <span class="project-tech">Animación</span>
+            <span class="project-link-arrow">↗</span>
+          </div>
+        </a>
+        <a href="https://uxdesign.cc/" target="_blank" rel="noopener noreferrer" class="project-card project-card--wide">
+          <div class="project-glow"></div>
+          <div class="project-tag">UX · Experiencia</div>
+          <h3 class="project-name">Diseño de Experiencia de Usuario</h3>
+          <p class="project-desc">Proyectos centrados en el usuario donde la investigación, el wireframing y el prototipado se integran para crear productos digitales coherentes, funcionales y significativos.</p>
+          <div class="project-footer">
+            <span class="project-tech">Research</span>
+            <span class="project-tech">Wireframing</span>
+            <span class="project-tech">Prototipado</span>
+            <span class="project-link-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section-full reveal-section" id="contacto">
+    <div class="section-inner">
+      <div class="section-badge">連絡</div>
+      <h2 class="section-title">Contacto</h2>
+      <div class="section-divider"><span class="div-line"></span><span class="div-icon">⊹</span><span class="div-line"></span></div>
+      <p class="contact-intro">¿Tienes un proyecto en mente? Hablemos y creemos algo extraordinario juntos.</p>
+      <div class="contact-grid">
+        <a href="https://www.instagram.com/iamvelasco0?igsh=ZGhiZTh1MG5pemNu&utm_source=qr" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-glow"></div>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <span class="contact-label">Instagram</span>
+          <span class="contact-handle">@iamvelasco0</span>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/sergio-velasco-daza/" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-glow"></div>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-handle">Sergio Velasco</span>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="https://discord.gg/9sb8gZ7Z" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-glow"></div>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/>
+            </svg>
+          </div>
+          <span class="contact-label">Discord</span>
+          <span class="contact-handle">iamvelasco0</span>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="https://github.com/velascodazasergio-png" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <div class="contact-glow"></div>
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </div>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-handle">@velascodazasergio-png</span>
+          <span class="contact-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span class="footer-jp">桜</span>
+    <span class="footer-text">Sergio Velasco Daza · 2026</span>
+    <span class="footer-jp">桜</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="portfolio.js"></script>
+</body>
+</html>
